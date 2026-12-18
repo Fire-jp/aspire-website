@@ -25,6 +25,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        #news article { display: grid; grid-template-columns: 11rem 1fr; gap: 1.5rem; padding: 1.5rem 0; border-top: 1px solid var(--border-subtle); }
+        #news time { color: var(--secondary-color); font-weight: 600; }
+        #news h3 { color: var(--primary-color); margin-bottom: .5rem; line-height: 1.4; }
+        #news p { line-height: 1.7; margin: 0; }
+        @media (max-width: 700px) { #news article { grid-template-columns: 1fr; gap: .5rem; } }
+    </style>
 </head>
 <body>
 
@@ -82,6 +89,29 @@
             <svg class="hero-deco hero-deco-2" width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="100" cy="100" r="100" fill="var(--secondary-color)" opacity="0.05"/>
             </svg>
+        </section>
+
+        <section id="news" class="section" aria-labelledby="news-title">
+            <div class="container" style="max-width: 920px">
+                <div class="section-header">
+                    <h2 id="news-title" class="section-title" data-en="Recent News" data-ja="最新情報">Recent News</h2>
+                </div>
+                <!-- Add new articles above the latest entry. -->
+                <article>
+                    <time datetime="2026-12" data-en="December 2026" data-ja="2026年12月">December 2026</time>
+                    <div>
+                        <h3 data-en="Where do signers look when both hands are busy?" data-ja="両手がふさがっているとき、手話者はどこを見るのか">Where do signers look when both hands are busy?</h3>
+                        <p data-en="In our first cooking recording, both signers spent most of the time looking at their work when both hands were occupied. We are now examining when they shift their gaze to each other." data-ja="初回の調理場面の映像では、手話者は二人とも、両手がふさがっている時間の大半で手元を見ていました。現在、どのようなタイミングで相手に視線を移すのかを調べています。">In our first cooking recording, both signers spent most of the time looking at their work when both hands were occupied. We are now examining when they shift their gaze to each other.</p>
+                    </div>
+                </article>
+                <article>
+                    <time datetime="2026-11-19" data-en="19 November 2026" data-ja="2026年11月19日">19 November 2026</time>
+                    <div>
+                        <h3 data-en="A second cooking session in Karuizawa" data-ja="軽井沢で2回目の調理場面の収録を実施">A second cooking session in Karuizawa</h3>
+                        <p data-en="We recorded two Deaf signers planning and preparing a meal together in Japanese Sign Language. A wearable camera captured a first-person view alongside footage from two side cameras." data-ja="軽井沢で、ろう者二人が日本手話で相談しながら一緒に料理をする様子を収録しました。側面からの映像に加え、ウェアラブルカメラで参加者の視点からも撮影しました。">We recorded two Deaf signers planning and preparing a meal together in Japanese Sign Language. A wearable camera captured a first-person view alongside footage from two side cameras.</p>
+                    </div>
+                </article>
+            </div>
         </section>
 
         <!-- Principles -->
